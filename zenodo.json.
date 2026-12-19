@@ -1,0 +1,22 @@
+{
+  "title": "INTX-IQ: Iraq NeuroToxicity Exposure Registry — Dhi Qar Open Harmonized Dataset",
+  "upload_type": "dataset",
+  "description": "An open-source, auditable environmental and pediatric neurotoxicity data registry harmonizing peer-reviewed heavy metal and hydrocarbon exposure studies from Dhi Qar Governorate, Iraq, using deterministic unit auditing (Pint/Pandera) and human-in-the-loop (HITL) table verification.",
+  "creators": [
+    {
+      "name": "Mutshar, Zayed Haider",
+      "affiliation": "Independent Researcher, Al-Rifa'i, Dhi Qar, Iraq"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Environmental Neurotoxicology",
+    "Heavy Metals",
+    "PAHs",
+    "Dhi Qar",
+    "Iraq",
+    "FAIR Data",
+    "Child Epistemic Justice"
+  ],
+  "access_right": "open"
+}
