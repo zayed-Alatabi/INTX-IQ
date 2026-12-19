@@ -1,0 +1,1 @@
+study_id,year,sampling_year,is_baseline,location,matrix,matrix_subtype,weight_basis,pollutant,metric_type,raw_value,raw_unit,is_censored,lod_value,min_val,max_val,raw_sd,sample_size_n,source_page,source_table,human_verified,doi_or_url,notes
