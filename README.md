@@ -1,17 +1,19 @@
 # INTX-IQ
 
-**Iraq NeuroToxicity Exposure Registry — Dhi Qar Open Harmonized Dataset & Deterministic Auditing Pipeline**
+[![OSF Preregistration](https://img.shields.io/badge/OSF%20Preregistration-10.17605%2FOSF.IO%2FCQ3N4-337AB7)](https://doi.org/10.17605/OSF.IO/CQ3N4)
 
-Open-source, auditable environmental and pediatric neurotoxicity data registry harmonizing peer-reviewed heavy metal, hydrocarbon (PAHs/TPH), and ambient air exposure studies from **Dhi Qar Governorate, southern Iraq**, using deterministic unit auditing (`Python` / `Pint` / `Pandera`) and mandatory human-in-the-loop (HITL) table verification.
+**An Open, Scalable Environmental and Pediatric Neurotoxicity Data Registry and Living Systematic Evidence Map (Phase 1: Dhi Qar, Iraq)**
 
-> **Current Status — Hard Stop Active:** `data/raw_extracted.csv` contains the canonical schema header only. No numeric study results are populated into `data/clean_data.csv` until OSF preregistration is complete and every extracted table cell passes visual HITL verification against the unmodified source PDF.
+INTX-IQ is an open-source, modular, scalable environmental and pediatric neurotoxicity data registry and living systematic evidence map designed to harmonize peer-reviewed heavy metal, hydrocarbon (PAHs/TPH), and ambient air exposure studies across **Iraq** (expanding to **Basra** and the **Tigris–Euphrates basin**) and **under-monitored regions globally**, using deterministic unit auditing (`Python` / `Pint` / `Pandera`) and mandatory human-in-the-loop (HITL) table verification.
+
+> **Preregistration Status — Hard Stop Officially Lifted (`DOI: 10.17605/OSF.IO/CQ3N4`):** The OSF preregistration protocol is locked at [https://doi.org/10.17605/OSF.IO/CQ3N4](https://doi.org/10.17605/OSF.IO/CQ3N4), officially lifting the pre-preregistration Hard Stop. Data extraction into `data/raw_extracted.csv` and audited release into `data/clean_data.csv` proceed strictly under the mandatory HITL visual verification gate (`human_verified == True` against unmodified source PDF tables).
 
 ---
 
 ## Project Scope
 
-- **Geographic Core:** Dhi Qar Governorate, southern Iraq (Nasiriyah, Al-Rifa'i, Al-Gharraf Oil Field & River, Al-Shatrah, Suq Al-Shuyukh, Al-Chibayish, Al-Nasr, and Al-Batha).
-- **Evidence Inventory:** Built around **16 Tier-1 auditable Dhi Qar studies** prioritized within an **88-study screened inventory** (PRISMA 2020 screening log, live DOI verification, and full-text audit flags across water, sediment, soil, street dust, ambient air, dietary fish/plant, and human/pediatric biomonitoring matrices).
+- **Scalable Living Registry Architecture:** Modular schema, deterministic `Pint`/`Pandera` auditing pipeline, and FAIR packaging engineered to scale across Iraqi governorates (expanding to **Basra** and the wider **Tigris–Euphrates basin**) and comparable **under-monitored regions globally**.
+- **Phase 1 Pilot — Dhi Qar Governorate, Southern Iraq:** Explicitly designated as **Phase 1 Pilot** (Nasiriyah, Al-Rifa'i, Al-Gharraf Oil Field & River, Al-Shatrah, Suq Al-Shuyukh, Al-Chibayish, Al-Nasr, and Al-Batha), anchored on **16 Tier-1 auditable studies within an 88-study screened inventory** (PRISMA 2020 screening log, live DOI verification, and full-text audit flags across water, sediment, soil, street dust, ambient air, dietary fish/plant, and human/pediatric biomonitoring matrices).
 - **Quality Appraisal Frameworks:** Environmental exposure studies are appraised using **SciRAP**; human and pediatric biomonitoring studies are appraised using **NTP OHAT**, alongside **PRISMA 2020** and **COSTER** reporting standards.
 - **No Copyrighted PDFs in Git:** Original source PDFs are strictly excluded via `.gitignore` (`raw_pdfs/`, `*.pdf`).
 
@@ -66,7 +68,7 @@ All deterministic threshold comparisons and risk-assessment guardrails adhere to
 ├── .agents/skills/dhiqar-standards/SKILL.md   # Binding v2.0 methodological & toxicological standard
 ├── .github/workflows/ci.yml                   # Automated pytest CI (Python 3.11)
 ├── data/
-│   └── raw_extracted.csv                      # Canonical header-only template (pre-OSF Hard Stop)
+│   └── raw_extracted.csv                      # Canonical schema template (HITL-gated extraction; OSF DOI locked)
 ├── scripts/
 │   ├── __init__.py
 │   └── audit.py                               # Deterministic Pint + Pandera auditing pipeline
