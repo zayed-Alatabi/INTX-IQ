@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset or auditing pipeline, please cite it as below."
+title: "INTX-IQ: Iraq NeuroToxicity Exposure Registry — Dhi Qar Open Harmonized Dataset"
+version: 0.1.0-alpha
+date-released: 2026-12-19
+authors:
+  - family-names: "Mutshar"
+    given-names: "Zayed Haider"
+    affiliation: "Independent Researcher, Al-Rifa'i, Dhi Qar, Iraq"
+license: "MIT"
+repository-code: "https://github.com/zayed-Alatabi/INTX-IQ"
