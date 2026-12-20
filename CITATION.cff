@@ -1,16 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this dataset or auditing pipeline, please cite it as below."
+message: "If you use this auditing pipeline, please cite the software repository below. To cite the preregistration protocol, cite the OSF DOI listed under references."
 title: "INTX-IQ: An Open, Scalable Environmental and Pediatric Neurotoxicity Data Registry and Living Systematic Evidence Map (Phase 1: Dhi Qar, Iraq)"
+type: software
 version: 0.1.0-alpha
-date-released: 2026-12-19
+date-released: 2026-12-20
 authors:
   - family-names: "Mutshar"
     given-names: "Zayed Haider"
     affiliation: "Independent Researcher, Al-Rifa'i, Dhi Qar, Iraq"
     orcid: "https://orcid.org/0009-0003-3925-4972"
-identifiers:
-  - type: doi
-    value: "10.17605/OSF.IO/CQ3N4"
-    description: "OSF Preregistration Protocol for INTX-IQ (Phase 1: Dhi Qar, Iraq)"
+references:
+  - type: document
+    title: "INTX-IQ OSF Preregistration Protocol (Phase 1: Dhi Qar, Iraq)"
+    authors:
+      - family-names: "Mutshar"
+        given-names: "Zayed Haider"
+        orcid: "https://orcid.org/0009-0003-3925-4972"
+    doi: "10.17605/OSF.IO/CQ3N4"
+    url: "https://doi.org/10.17605/OSF.IO/CQ3N4"
 license: "MIT"
 repository-code: "https://github.com/zayed-Alatabi/INTX-IQ"

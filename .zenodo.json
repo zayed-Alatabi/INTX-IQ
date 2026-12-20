@@ -1,7 +1,7 @@
 {
   "title": "INTX-IQ: An Open, Scalable Environmental and Pediatric Neurotoxicity Data Registry and Living Systematic Evidence Map (Phase 1: Dhi Qar, Iraq)",
-  "upload_type": "dataset",
-  "description": "An open, modular, scalable environmental and pediatric neurotoxicity data registry and living systematic evidence map across Iraq (expanding to Basra and the Tigris-Euphrates basin) and under-monitored regions globally. Phase 1 Pilot harmonizes 16 Tier-1 auditable peer-reviewed heavy metal, hydrocarbon (PAHs/TPH), and ambient air exposure studies prioritized within an 88-study Dhi Qar Governorate inventory using deterministic unit auditing (Pint/Pandera), Helsel censored <LOD preservation, and mandatory human-in-the-loop (HITL) table verification under OSF Preregistration DOI 10.17605/OSF.IO/CQ3N4.",
+  "upload_type": "software",
+  "description": "Open-source deterministic Pint/Pandera auditing pipeline (v0.1.0-alpha, pre-extraction) for an open, modular, scalable environmental and pediatric neurotoxicity data registry and living systematic evidence map (Phase 1 Pilot: Dhi Qar Governorate, southern Iraq; expanding to Basra and the Tigris-Euphrates basin). Enforces row-level quarantine-by-default, Helsel left-censored <LOD preservation, strict toxicological benchmark applicability guards, ban on Lead (Pb) Hazard Quotient calculations, and mandatory human-in-the-loop (HITL) table verification under OSF Preregistration DOI 10.17605/OSF.IO/CQ3N4. Dual-licensed: software/code/tests are licensed under MIT; curated datasets and screening logs (once released) are licensed under CC-BY-4.0.",
   "creators": [
     {
       "name": "Mutshar, Zayed Haider",
@@ -16,7 +16,7 @@
       "scheme": "doi"
     }
   ],
-  "license": "cc-by-4.0",
+  "license": "MIT",
   "keywords": [
     "Environmental Neurotoxicology",
     "Living Systematic Evidence Map",
@@ -26,7 +26,9 @@
     "Tigris-Euphrates Basin",
     "Iraq",
     "FAIR Data",
-    "Child Epistemic Justice"
+    "Child Epistemic Justice",
+    "Pint",
+    "Pandera"
   ],
   "access_right": "open"
 }
