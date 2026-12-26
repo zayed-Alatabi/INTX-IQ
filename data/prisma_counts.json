@@ -3,7 +3,7 @@
   "osf_doi": "10.17605/OSF.IO/CQ3N4",
   "phase": "Phase 1 — Dhi Qar Governorate ONLY (Basra deferred to v2.0)",
   "protocol_standard": "PRISMA 2020 + COSTER + dhiqar-standards v2.0 + Protocol Amendment v1.1",
-  "updated_at_utc": "2026-12-26T18:58:00Z",
+  "updated_at_utc": "2026-12-26T19:05:00Z",
   "hitl_hard_stop_enforced": true,
   "registry_screening_31_pdfs": {
     "total_studies_in_dq_registry": 31,
@@ -12,17 +12,19 @@
       "INTX-DQ-022 (Allafta & Opp 2020 Basra)"
     ],
     "by_status": {
-      "EXCLUDED_QA": 19,
-      "HOLD_AUTHOR_CONTACTED": 4,
-      "EXCLUDED_OUT_OF_SCOPE": 3,
+      "EXCLUDED_QA": 22,
       "EXCLUDED_INTEGRITY": 3,
+      "EXCLUDED_OUT_OF_SCOPE": 3,
+      "CONDITIONAL_NEEDS_HITL": 2,
       "INCLUDED_VERIFIED": 1,
-      "CONDITIONAL_NEEDS_HITL": 1
+      "HOLD_AUTHOR_CONTACTED": 0,
+      "PENDING_REVIEW": 0
     },
     "summary_buckets": {
-      "definitively_excluded_studies": 25,
-      "awaiting_classification_provisional_not_excluded": 5,
+      "definitively_excluded_studies": 28,
+      "conditional_with_documented_gaps_studies": 2,
       "included_hitl_verified_studies": 1,
+      "awaiting_author_reply_studies": 0,
       "pending_review_studies": 0
     }
   },
@@ -45,5 +47,5 @@
     },
     "pahs_quarantine_rows": 4
   },
-  "prisma_diagram_status": "PROVISIONAL (0 PENDING_REVIEW; 4 author-contacted studies close Dec 28-29, 2026; 1 conditional HITL)"
+  "prisma_diagram_status": "AUTHOR_WINDOW_CLOSED (0 PENDING_REVIEW; 0 awaiting author reply; 28 definitively excluded, 2 conditional with documented gaps in needs_review.csv, 1 fully HITL-verified in clean_data.csv)"
 }
