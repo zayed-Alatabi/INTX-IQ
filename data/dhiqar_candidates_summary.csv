@@ -1,0 +1,11 @@
+﻿study_id,matrix,pollutant,unit_domain,n_rows,min,median,max
+INTX-DQ-002,water,Cd,water_ug_L,6,0.2,0.65,2.5
+INTX-DQ-002,water,Cu,water_ug_L,6,5.0,11.0,25.0
+INTX-DQ-002,water,Pb,water_ug_L,6,1.0,4.5,15.0
+INTX-DQ-002,water,Zn,water_ug_L,6,15.0,23.5,50.0
+INTX-DQ-008,water,Cd,water_ug_L,12,0.074,0.23,0.523
+INTX-DQ-008,water,Pb,water_ug_L,16,0.085,0.548,4.306
+INTX-DQ-029,water,Cd,water_ug_L,3,1.0,1.0,4.0
+INTX-DQ-029,water,Cu,water_ug_L,3,13.0,57.0,62.0
+INTX-DQ-029,water,Pb,water_ug_L,3,2.0,19.0,32.0
+INTX-DQ-029,water,Zn,water_ug_L,3,55.0,169.0,349.0

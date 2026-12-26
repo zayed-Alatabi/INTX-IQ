@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-12-26T17:28:54.398572+00:00",
+  "scope": "Dhi Qar Governorate ONLY (Phase 1)",
+  "locked_release_untouched": true,
+  "hitl_gate_enforced": true,
+  "counts": {
+    "input_locked_v1_rows": 750,
+    "dhiqar_candidates_needs_spotcheck": 64,
+    "dhiqar_quarantined_rows": 493,
+    "basra_deferred_v2_rows": 193,
+    "github_human_verified_clean_rows": 2,
+    "github_visually_audited_raw_rows": 64
+  },
+  "dhiqar_candidates_by_study": {
+    "INTX-DQ-008": 28,
+    "INTX-DQ-002": 24,
+    "INTX-DQ-029": 12
+  },
+  "sha256": {
+    "dhiqar_candidates_needs_spotcheck.csv": "10eee0eb9970566739c9224bbecbf2ea24dffeb5e724bdaf01da9f75aac6fd5a",
+    "dhiqar_quarantine_all.csv": "903e281cc299275a241930d60392c40b3bebb345a4a2e60bad4125f40438f13c",
+    "basra_deferred_v2.csv": "ea4699b486694bfa3c55cad2b3b081789f2229c86ce957e623ab045a00675a66",
+    "dhiqar_github_verified_clean.csv": "fb3faa1daa9a3714841529e99f638880e8fef93f593c4180b7e0fdaf60d7b8d0",
+    "dhiqar_github_visually_audited_raw.csv": "8be21fbdf0dd2033e4c380651abd7c49fe479c11bf85dc92c95e5508ab6b3f59",
+    "dhiqar_candidates_summary.csv": "f0b8e3f1e02520508142e0f87c9a652f0f7a92015f1e469396408d9e06c69d45"
+  }
+}

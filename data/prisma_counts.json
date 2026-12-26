@@ -1,0 +1,43 @@
+{
+  "project": "INTX-IQ (Iraq NeuroToxicity Exposure Registry)",
+  "osf_doi": "10.17605/OSF.IO/CQ3N4",
+  "phase": "Phase 1 — Dhi Qar Governorate ONLY (Basra deferred to v2.0)",
+  "protocol_standard": "PRISMA 2020 + COSTER + dhiqar-standards v2.0 + Protocol Amendment v1.1",
+  "updated_at_utc": "2026-12-26T17:35:00Z",
+  "hitl_hard_stop_enforced": true,
+  "registry_screening_31_pdfs": {
+    "total_studies_in_dq_registry": 31,
+    "reserved_external_ids_not_in_dhiqar_pdfs": [
+      "INTX-DQ-016 (Shaghnab 2024 SSRN preprint)",
+      "INTX-DQ-022 (Allafta & Opp 2020 Basra)"
+    ],
+    "by_status": {
+      "EXCLUDED_QA": 12,
+      "HOLD_AUTHOR_CONTACTED": 4,
+      "EXCLUDED_OUT_OF_SCOPE": 3,
+      "EXCLUDED_INTEGRITY": 3,
+      "INCLUDED_VERIFIED": 1,
+      "PENDING_REVIEW": 7,
+      "CONDITIONAL_NEEDS_HITL": 1
+    }
+  },
+  "zero_based_reaudit_reconciliation_2026_12_26": {
+    "source_locked_v1_rows": 750,
+    "dhiqar_clean_water_candidates_staged_unverified": 64,
+    "dhiqar_quarantined_rows_excluded_from_repo": 493,
+    "basra_rows_deferred_to_v2": 193,
+    "reconciliation_exact_match": true
+  },
+  "repo_audit_pipeline_status": {
+    "raw_extracted_total_rows": 128,
+    "studies_in_raw_extracted": {
+      "INTX-DQ-017": 36,
+      "INTX-DQ-008": 28,
+      "INTX-DQ-019": 24,
+      "INTX-DQ-002": 24,
+      "INTX-DQ-029": 12,
+      "INTX-DQ-010": 4
+    },
+    "pahs_quarantine_rows": 4
+  }
+}
