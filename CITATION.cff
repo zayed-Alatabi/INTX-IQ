@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this auditing pipeline, please cite the software repository below. To cite the preregistration protocol, cite the OSF DOI listed under references."
 title: "INTX-IQ: An Open, Scalable Environmental and Pediatric Neurotoxicity Data Registry and Living Systematic Evidence Map (Phase 1: Dhi Qar, Iraq)"
 type: software
-version: 0.1.0-alpha
-date-released: 2026-12-20
+version: 0.2.0-phase1
+date-released: 2026-12-26
 authors:
   - family-names: "Mutshar"
     given-names: "Zayed Haider"

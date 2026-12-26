@@ -30,3 +30,9 @@ jobs:
 
       - name: Run regression tests
         run: pytest -v
+
+      - name: Verify deterministic audit outputs match committed CSVs
+        run: |
+          python scripts/audit.py --input data/raw_extracted.csv --output-dir /tmp/ci_audit_check
+          diff -u data/clean_data.csv /tmp/ci_audit_check/clean_data.csv
+          diff -u data/needs_review.csv /tmp/ci_audit_check/needs_review.csv
