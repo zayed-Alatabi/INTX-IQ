@@ -1,6 +1,6 @@
 # Protocol Deviations Log — INTX-IQ
 
-**Last Updated:** `2026-12-26`  
+**Last Updated:** `2026-12-27`  
 **Preregistered Protocol:** OSF Preregistration [`10.17605/OSF.IO/CQ3N4`](https://doi.org/10.17605/OSF.IO/CQ3N4)  
 **Applies to:** `INTX-IQ` `v0.2.0-phase1` (Phase 1: Dhi Qar Governorate, Southern Iraq)
 
@@ -44,3 +44,12 @@ This log documents transparent, scientifically justified refinements made to the
 
 - **Change:** Rejected an automated 750-row extraction draft after forensic auditing detected column shifts (`INTX-DQ-017` Tables 2/5/8), leaked reference/statistical rows (`MCL`, `MPC`, `LSD`, `Mean`, `Int. Soils*`), auto-inferred `weight_basis`/`raw_unit`, and foreign literature comparisons in automated PAH text parsing. Executed a zero-based reconciliation (`750 = 64` shift-free Dhi Qar water spot-check candidates + `493` quarantined + `193` Basra rows deferred to `v2.0`; checksums archived in `data/dhiqar_package_manifest.json`).
 - **Rationale:** Enforces the HITL Hard-Stop gate and geographic purity of Phase 1 (Dhi Qar Governorate only) so that zero shifted, auto-inferred, or out-of-governorate values ever enter `data/clean_data.csv`.
+
+## Deviation 6 — Conservative Resolution of Pending Studies & Author-Correspondence Cutoff (`2026-12-26` / `2026-12-27`)
+
+- **Change:**
+  - Conservatively resolved all `7` previously `PENDING_REVIEW` Dhi Qar studies (`INTX-DQ-018, 020, 024, 025, 030, 031, 032`) to `EXCLUDED_QA` after structured PDF auditing confirmed `0/4` analytical QA/QC indicators (no LOD/LOQ, no CRM/recovery, no blanks, no RSD/RPD), alongside specific defects (`INTX-DQ-024`: no stated analytical instrument; `INTX-DQ-025`: serum-only Pb matrix + missing IRB; `INTX-DQ-031/032`: missing `weight_basis`; `INTX-DQ-030`: 70.1% text overlap with `INTX-DQ-018`).
+  - Closed the author-correspondence waiting window with zero responses (`HOLD_AUTHOR_CONTACTED = 0`): excluded `INTX-DQ-003`, `INTX-DQ-007`, and `INTX-DQ-011` as `EXCLUDED_QA` (unresolved QA/QC and `weight_basis` gaps) and retained `INTX-DQ-017` as `CONDITIONAL_NEEDS_HITL` alongside `INTX-DQ-019` (visually audited rows kept transparently in `data/needs_review.csv` with `human_verified = False`).
+  - Published the official PRISMA 2020 study-level flow diagram (`figures/prisma_2020_dhiqar_phase1.png` and `.svg`, generated via Haddaway et al. 2022 from `data/prisma2020_official_upload.csv`), explicitly separated from the row-level audit reconciliation table in `README.md`.
+- **Rationale:** Eliminates indefinite pending/hold ambiguity prior to Phase 1 freeze and The Earth Prize 2027 blueprint submission while preserving full audit transparency (`31 = 28` definitively excluded `+ 2` conditional with documented gaps `+ 1` fully HITL-verified).
+
