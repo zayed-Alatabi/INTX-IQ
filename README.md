@@ -8,23 +8,33 @@
 
 INTX-IQ is an open-source, modular, scalable environmental and pediatric neurotoxicity data registry and living systematic evidence map designed to audit and harmonize peer-reviewed heavy metal, hydrocarbon (PAHs/TPH), and ambient air exposure studies across **Iraq** (Phase 1: **Dhi Qar Governorate**; deferred expansion to **Basra** in `v2.0` and the **Tigris–Euphrates basin** in `v3.0`) and **under-monitored regions globally**, using 100% offline deterministic unit auditing (`Python` / `Pint` / `Pandera`) and mandatory human-in-the-loop (HITL) visual table verification.
 
-> **Current Repository Status — `v0.2.0-phase1` (Phase 1 Dhi Qar Audited Registry & HITL Pipeline, `2026-12-26`):**  
+> **Current Repository Status — `v0.2.0-phase1` (Phase 1 Dhi Qar Audited Registry & HITL Pipeline, `2026-12-27`):**  
 > Locked OSF preregistration: [https://doi.org/10.17605/OSF.IO/CQ3N4](https://doi.org/10.17605/OSF.IO/CQ3N4).  
-> Of **31 Dhi Qar primary & screening studies** tracked in [`data/dq_registry.csv`](data/dq_registry.csv), strict analytical QA/QC and PRISMA 2020 screening reveal a severe local **"Toxic Evidence Desert"**: only **1 study (`INTX-DQ-010`, Grmasha et al., 2023)** currently holds fully HITL-verified rows in [`data/clean_data.csv`](data/clean_data.csv) (`2` clean rows), while **`126` rows** across `6` studies sit transparently quarantined in [`data/needs_review.csv`](data/needs_review.csv) awaiting visual HITL sign-off or author clarification. Zero automated or unverified rows are allowed into `data/clean_data.csv`. See [`PROTOCOL_DEVIATIONS.md`](PROTOCOL_DEVIATIONS.md) for all documented refinements (including **Protocol Amendment v1.1**).
+> Of **31 Dhi Qar full-text studies assessed** in [`data/dq_registry.csv`](data/dq_registry.csv) (`0` pending review, `0` awaiting author reply after closing the correspondence window), strict analytical QA/QC and PRISMA 2020 screening reveal a severe local **"Toxic Evidence Desert"**: **28 studies (90.3%)** are definitively excluded (`22` QA/QC failure incl. `3` no author reply, `3` data/paper integrity failure, `3` out of scope), **2 studies (6.5%)** remain conditional with documented gaps in [`data/needs_review.csv`](data/needs_review.csv) (`INTX-DQ-017`, `INTX-DQ-019`), and only **1 study (3.2%, `INTX-DQ-010`, Grmasha et al., 2023)** currently holds fully HITL-verified rows in [`data/clean_data.csv`](data/clean_data.csv) (`2` clean rows). Zero automated or unverified rows are allowed into `data/clean_data.csv`. See [`PROTOCOL_DEVIATIONS.md`](PROTOCOL_DEVIATIONS.md) for all documented refinements (including **Protocol Amendment v1.1**).
 
 ---
 
-## Phase 1 Live Registry Snapshot (Dhi Qar Only — `2026-12-26`)
+## PRISMA 2020 Flow Diagram — Study-Level Screening (Phase 1: Dhi Qar)
 
-| Metric | Count | Authoritative File |
+Generated directly from the official **PRISMA 2020** flow-diagram tool (Haddaway et al., 2022) using [`data/prisma2020_official_upload.csv`](data/prisma2020_official_upload.csv). Vector version: [`figures/prisma_2020_dhiqar_phase1.svg`](figures/prisma_2020_dhiqar_phase1.svg).
+
+![INTX-IQ Phase 1 Dhi Qar PRISMA 2020 Flow Diagram](figures/prisma_2020_dhiqar_phase1.png)
+
+> **Unit of Counting Note:** The PRISMA 2020 diagram above tracks **bibliographic records and full-text studies** (`814` identified → `670` screened → `31` assessed → `28` definitively excluded, `2` conditional in `needs_review.csv`, `1` fully HITL-verified in `clean_data.csv`). Row-level concentration measurements are tracked separately in the deterministic audit table below to avoid conflating studies with measurement rows.
+
+---
+
+## Row-Level Deterministic Audit Reconciliation (Dhi Qar Only — `2026-12-27`)
+
+| Level / Metric | Count | Authoritative File |
 |---|---:|---|
-| Dhi Qar studies indexed & screened (PRISMA 2020) | **31** | [`data/dq_registry.csv`](data/dq_registry.csv), [`data/prisma_counts.json`](data/prisma_counts.json) |
-| Total exposure rows staged for deterministic audit | **128** | [`data/raw_extracted.csv`](data/raw_extracted.csv) (`64` visually audited + `64` water spot-check candidates) |
-| **HITL-verified clean rows (`human_verified == True`)** | **2** | [`data/clean_data.csv`](data/clean_data.csv) (`INTX-DQ-010`: water `BaP`, sediment `Σ16 PAHs`) |
-| Quarantined / HITL-pending rows (`Needs-Review`) | **126** | [`data/needs_review.csv`](data/needs_review.csv) (`INTX-DQ-002`, `008`, `010`, `017`, `019`, `029`) |
-| Quarantined PAH text-extraction rows (excluded) | **4** | [`data/pahs_quarantine_2026.csv`](data/pahs_quarantine_2026.csv) |
-| Zero-based re-audit reconciliation (frozen v1 check) | **750 = 64 + 493 + 193** | [`data/dhiqar_package_manifest.json`](data/dhiqar_package_manifest.json) (`193` Basra rows deferred to `v2.0`) |
-| Automated offline regression tests (`Python 3.12`) | **19 / 19 passing** | [`tests/test_audit.py`](tests/test_audit.py) |
+| **Study-Level:** Full-text studies assessed (`PRISMA 2020`) | **31** (`28` excl. / `2` cond. / `1` verified) | [`data/dq_registry.csv`](data/dq_registry.csv), [`data/prisma_counts.json`](data/prisma_counts.json) |
+| **Row-Level (Active Repo):** Exposure rows staged for `audit.py` | **128** | [`data/raw_extracted.csv`](data/raw_extracted.csv) (`64` visually audited + `64` water spot-check candidates) |
+| **Row-Level (Verified):** HITL-verified clean rows (`human_verified == True`) | **2** | [`data/clean_data.csv`](data/clean_data.csv) (`INTX-DQ-010`: water `BaP`, sediment `Σ16 PAHs` — manual audit, separate from auto-text quarantine) |
+| **Row-Level (Quarantined):** Needs-Review / HITL-pending rows | **126** | [`data/needs_review.csv`](data/needs_review.csv) (`INTX-DQ-002`, `008`, `010`, `017`, `019`, `029`; `human_verified == False`) |
+| **Row-Level (PAH Quarantine):** Excluded automated PAH text-extraction rows | **4** | [`data/pahs_quarantine_2026.csv`](data/pahs_quarantine_2026.csv) |
+| **Row-Level (Frozen v1 Audit):** Zero-based reconciliation of locked v1 dump | **750 = 64 + 493 + 193** | [`data/dhiqar_package_manifest.json`](data/dhiqar_package_manifest.json) (`64` Dhi Qar water candidates + `493` quarantined + `193` Basra rows deferred to `v2.0`) |
+| **Verification:** Offline regression tests (`Python 3.12`) | **19 / 19 passing** | [`tests/test_audit.py`](tests/test_audit.py) |
 
 ---
 
@@ -98,9 +108,13 @@ All deterministic threshold comparisons adhere to [`.agents/skills/dhiqar-standa
 │   ├── clean_data.csv                         # Deterministic-Checks-Passed HITL-verified output (2 rows)
 │   ├── needs_review.csv                       # Quarantined / HITL-pending rows with structured audit flags (126 rows)
 │   ├── prisma_counts.json                     # Reconciled PRISMA 2020 & zero-based re-audit counts
+│   ├── prisma2020_official_upload.csv         # Official PRISMA 2020 Shiny App input CSV
 │   ├── dhiqar_candidates_summary.csv          # Summary ranges for 64 Dhi Qar water spot-check candidates
 │   ├── dhiqar_package_manifest.json           # SHA-256 checksums & 750-row zero-based reconciliation manifest
 │   └── pahs_quarantine_2026.csv               # 4 quarantined PAH text-extraction rows (excluded from synthesis)
+├── figures/
+│   ├── prisma_2020_dhiqar_phase1.png          # Official PRISMA 2020 study-level flow diagram (300 DPI PNG)
+│   └── prisma_2020_dhiqar_phase1.svg          # Official PRISMA 2020 study-level flow diagram (vector SVG)
 ├── scripts/
 │   ├── __init__.py
 │   ├── audit.py                               # Offline deterministic Pint + Pandera auditing pipeline
